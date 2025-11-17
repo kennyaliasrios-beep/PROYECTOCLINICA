@@ -1,0 +1,14 @@
+package com.clinica;
+
+import com.clinica.ui.Login;
+
+import javax.swing.*;
+
+public class Main {
+    public static void main(String[] args) {
+        SwingUtilities.invokeLater(() -> {
+            Login l = new Login();
+            l.setVisible(true);
+        });
+    }
+}
